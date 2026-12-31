@@ -1,0 +1,15 @@
+export interface Input {
+  initial?: number;
+  label?: string;
+  onChange?: (count: number) => void;
+}
+
+<let/count=input.initial ?? 0>
+<return=count>
+
+<button onClick() {
+  count++;
+  input.onChange?.(count);
+}>
+  ${input.label ?? "Count"}: ${count}
+</button>

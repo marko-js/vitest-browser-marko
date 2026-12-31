@@ -1,0 +1,10 @@
+export interface Input {
+  name: string;
+}
+
+<id/labelId>
+<label id=labelId>Name ${input.name}</label>
+<input aria-labelledby=labelId>
+<a href=`#${labelId}`>Name</a>
+<if=input.name><p id="step-1">shown</p></if>
+<for|item| of=["a", "b"]><li>${item}</li></for>

@@ -1,0 +1,5 @@
+static function fail(): never {
+  throw new Error("render failed");
+}
+
+<p>${fail()}</p>

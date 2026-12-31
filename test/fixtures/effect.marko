@@ -1,0 +1,11 @@
+export interface Input {
+  log: string[];
+}
+
+<let/clicks=0>
+<script>
+  input.log.push("mount");
+  $signal.onabort = () => input.log.push("destroy");
+</script>
+<script>if (clicks) input.log.push(`click ${clicks}`)</script>
+<button onClick() { clicks++ }>effect</button>

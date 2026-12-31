@@ -1,0 +1,13 @@
+class {
+  onCreate() {
+    this.state = { show: true };
+  }
+}
+
+<div>
+  <label id:scoped="name">Name ${input.name}</label>
+  <input aria-labelledby:scoped="name">
+  <input type="radio" name:scoped="choice">
+  <a href:scoped="#name">Name</a>
+  <if(state.show)><p>shown</p></if>
+</div>

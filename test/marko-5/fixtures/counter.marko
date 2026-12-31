@@ -1,0 +1,11 @@
+class {
+  onCreate(input) {
+    this.state = { count: input.initial || 0 };
+  }
+  increment() {
+    this.state.count++;
+    this.emit(this.input.event || "change", this.state.count, "extra");
+  }
+}
+
+<button on-click("increment")>${input.label || "Count"}: ${state.count}</button>

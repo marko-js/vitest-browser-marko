@@ -1,0 +1,11 @@
+.vscode
+*.actual*
+*.DS_Store
+*.tsbuildinfo
+coverage
+dist
+node_modules
+npm-debug.log
+yarn.lock
+.vitest
+__traces__

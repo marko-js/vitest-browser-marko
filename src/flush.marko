@@ -1,0 +1,7 @@
+<!-- use tags -->
+// This runs while rendering, before effects. Marko renders and runs effects in
+// one synchronous pass, so code awaiting it continues after both. A <script>
+// would run with the effects, but Marko skips them if any template throws.
+<let/flushed=undefined as undefined | (() => void)>
+<const/_=flushed?.()>
+<return=(callback: () => void) => { flushed = callback }>

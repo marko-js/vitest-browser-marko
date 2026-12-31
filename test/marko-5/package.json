@@ -1,0 +1,10 @@
+{
+  "name": "marko-vitest-test-marko-5",
+  "private": true,
+  "type": "module",
+  "devDependencies": {
+    "@marko/runtime-tags": "6.6.0",
+    "@marko/vitest": "workspace:*",
+    "marko": "^5.44.0"
+  }
+}

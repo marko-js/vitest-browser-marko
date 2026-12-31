@@ -1,0 +1,5 @@
+packages:
+  - "."
+  - test/marko-5
+minimumReleaseAgeExclude:
+  - "@marko/vite@7.0.2"
